@@ -129,5 +129,3 @@ jupyter notebook insurance_claim_prediction.ipynb
 - Cross-validation for robust performance estimates
 
 ---
-
-*Prepared as part of a Machine Learning Internship Task.*
